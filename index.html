@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steel Canopy</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+  <div class="top"><span class="muted">shinepot games</span>
+    <span><a href="?lang=en">English</a> · <a href="?lang=ko">한국어</a></span></div>
+  <article data-lang="en">
+    <div class="hero"><img src="icon.png" alt=""><div><h1>Steel Canopy</h1><p class="muted">One drop. One ranger.</p></div></div>
+    <p>A top-down tactical action game about a lone paratrooper. Pack your supply crates, choose where to land, slip past patrols or fight your way through, and reach extraction before time runs out.</p>
+    <p>Three theaters, six missions. Keyboard, mouse and gamepad. No ads, no in-app purchases, no account. For Mac, iPhone and iPad.</p>
+    <p class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></p>
+    <div class="shots"><img src="shots/01-title.jpg" alt="Title screen"><img src="shots/02-radar-base.jpg" alt="Firefight at a radar base"><img src="shots/04-airdrop.jpg" alt="Supply drop from the transport plane"></div>
+  </article>
+  <article data-lang="ko">
+    <div class="hero"><img src="icon.png" alt=""><div><h1>강철 낙하산 (Steel Canopy)</h1><p class="muted">단 한 번의 강하, 단 한 명의 레인저.</p></div></div>
+    <p>홀로 적진에 낙하하는 공수부대원의 탑다운 전술 액션 게임입니다. 보급 상자를 꾸리고, 착지할 곳을 고르고, 순찰을 피하거나 정면으로 돌파해 제한 시간 안에 탈출 지점에 도착하세요.</p>
+    <p>3개 지역, 6개 작전. 키보드, 마우스, 게임패드 지원. 광고, 인앱 결제, 계정이 없습니다. Mac, iPhone, iPad용.</p>
+    <p class="links"><a href="support.html">지원</a><a href="privacy.html">개인정보 처리방침</a></p>
+    <div class="shots"><img src="shots/01-title.jpg" alt="타이틀 화면"><img src="shots/02-radar-base.jpg" alt="레이더 기지 교전"><img src="shots/04-airdrop.jpg" alt="수송기 보급 투하"></div>
+  </article>
+</main>
+<script>
+  (function () {
+    var asked = new URLSearchParams(location.search).get("lang");
+    var lang = asked || (navigator.languages || [navigator.language || "en"])[0];
+    document.documentElement.lang = /^ko/i.test(lang) ? "ko" : "en";
+  })();
+</script>
+</body>
+</html>
